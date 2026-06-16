@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "SuperLiminal",
+			"Path": "..\\Source\\SuperLiminal.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "SuperLiminalEditor",
+			"Path": "..\\Source\\SuperLiminalEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

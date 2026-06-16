@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\SuperLiminal.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\SuperLiminal.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\SuperLiminalEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\SuperLiminal">
+      <UniqueIdentifier>{D739AE7D-8430-3CFA-9C60-BCAC92EF0F74}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\SuperLiminal\SuperLiminal.Build.cs">
+      <Filter>Source\SuperLiminal</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\SuperLiminal\SuperLiminal.cpp">
+      <Filter>Source\SuperLiminal</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\SuperLiminal\SuperLiminal.h">
+      <Filter>Source\SuperLiminal</Filter>
+    </ClInclude>
+    <Filter Include="Source\SuperLiminal\Private">
+      <UniqueIdentifier>{B582E062-1D0E-3308-9CE3-92AA81F9B0DC}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\SuperLiminal\Private\PerspectiveObject.cpp">
+      <Filter>Source\SuperLiminal\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SuperLiminal\Private\SLCharacter.cpp">
+      <Filter>Source\SuperLiminal\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SuperLiminal\Private\SLGameMode.cpp">
+      <Filter>Source\SuperLiminal\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\SuperLiminal\Public">
+      <UniqueIdentifier>{39901E1B-F686-3492-A636-17E466E34CAF}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\SuperLiminal\Public\PerspectiveObject.h">
+      <Filter>Source\SuperLiminal\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\SuperLiminal\Public\SLCharacter.h">
+      <Filter>Source\SuperLiminal\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\SuperLiminal\Public\SLGameMode.h">
+      <Filter>Source\SuperLiminal\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

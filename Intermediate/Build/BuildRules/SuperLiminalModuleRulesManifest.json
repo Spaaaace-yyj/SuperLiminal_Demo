@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"E:\\Code\\UEC++\\SuperLiminal\\Source\\SuperLiminal\\SuperLiminal.Build.cs",
+		"E:\\Code\\UEC++\\SuperLiminal\\Source\\SuperLiminal.Target.cs",
+		"E:\\Code\\UEC++\\SuperLiminal\\Source\\SuperLiminalEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}
